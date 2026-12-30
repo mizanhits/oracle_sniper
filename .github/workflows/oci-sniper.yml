@@ -1,7 +1,0 @@
-name: OCI A1 Sniper
-
-# All triggers intentionally removed to stop further Oracle Cloud attempts.
-on: {}
-
-permissions:
-  contents: read
